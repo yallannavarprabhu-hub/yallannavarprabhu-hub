@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="32" viewBox="0 0 1200 32" role="img" aria-label="A fine blue signal line with a green node">
+  <path d="M0 16H1200" stroke="#304966" stroke-opacity=".22"/>
+  <path d="M0 16H570Q590 16 600 6T630 16H1200" fill="none" stroke="#245a9c" stroke-width="2" stroke-dasharray="6 10"/>
+  <circle cx="600" cy="16" r="5" fill="#198554"/>
+</svg>

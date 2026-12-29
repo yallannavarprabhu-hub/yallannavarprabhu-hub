@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-labelledby="title desc">
+  <title id="title">Thanks for stopping by</title><desc id="desc">Keep learning; keep building. Contact Prabhu Yallannavar at yallannavarprabhu@gmail.com.</desc>
+  <style>text{font-family:Arial,Helvetica,sans-serif}.lead{font-size:48px;font-weight:700;fill:#f3f6fc}.sub{font-size:32px;fill:#aab7c9}.small{font-size:22px;letter-spacing:2px;fill:#8db9ff}</style>
+  <rect width="1200" height="180" rx="16" fill="#0d2445" stroke="#aab7c9" stroke-opacity=".18"/>
+  <path d="M0 142H1200M940 0V180M980 0V180M1020 0V180" stroke="#aab7c9" stroke-opacity=".06"/>
+  <text x="48" y="72" class="lead">Thanks for stopping by.</text><text x="50" y="119" class="sub">Keep learning. Keep building.</text>
+  <path d="M852 55h68q20 0 20 20v16q0 20 20 20h170" fill="none" stroke="#70a9ff" stroke-width="2"/>
+  <circle cx="960" cy="75" r="5" fill="#71dfa3"/><text x="930" y="151" class="small">SADALGA / CSE</text>
+</svg>

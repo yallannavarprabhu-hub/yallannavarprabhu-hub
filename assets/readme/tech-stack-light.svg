@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title desc">
+  <title id="title">A signal map of Prabhu's toolkit</title><desc id="desc">Web: HTML5, CSS3, JavaScript. Programming: Python, Java. Version control: Git and GitHub.</desc>
+  <style>text{font-family:Arial,Helvetica,sans-serif}.head{font-size:38px;letter-spacing:3px;fill:#245a9c}.item{font-size:42px;font-weight:700;fill:#102a4e}.node{fill:#198554}.path{stroke:#245a9c;stroke-width:2;fill:none;stroke-dasharray:7 10;animation:flow 22s linear infinite}@keyframes flow{to{stroke-dashoffset:-180}}@media(prefers-reduced-motion:reduce){.path{animation:none}}</style>
+  <rect x="1" y="1" width="1198" height="268" rx="16" fill="#f3f6fc" stroke="#304966" stroke-opacity=".22"/>
+  <path class="path" d="M75 199H1125M400 82V198M800 82V198"/>
+  <g stroke="#245a9c" stroke-opacity=".55" fill="#f3f6fc" stroke-width="2"><circle cx="205" cy="199" r="7"/><circle cx="600" cy="199" r="7"/><circle cx="995" cy="199" r="7"/></g>
+  <circle class="node" cx="400" cy="82" r="6"/><circle class="node" cx="800" cy="82" r="6"/>
+  <text class="head" x="85" y="70">WEB</text><text class="item" x="85" y="143">HTML5 · CSS3</text><text class="item" x="85" y="190">JavaScript</text>
+  <text class="head" x="485" y="70">PROGRAMMING</text><text class="item" x="485" y="143">Python</text><text class="item" x="485" y="190">Java</text>
+  <text class="head" x="850" y="70">VERSION CTRL</text><text class="item" x="850" y="143">Git</text><text class="item" x="850" y="190">GitHub</text>
+  <text x="85" y="244" font-size="21" letter-spacing="3" fill="#536a83" font-family="Arial">TOOLS CONNECT IDEAS TO THINGS YOU CAN USE</text>
+</svg>

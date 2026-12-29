@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">Prabhu Yallannavar — CSE student</title>
+  <desc id="desc">A warm light signal-map illustration with blue pathways and the message: learning new technologies, building useful projects.</desc>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif}.label{font-size:18px;letter-spacing:3px;fill:#245a9c}.name{font-size:60px;font-weight:700;letter-spacing:-2px;fill:#102a4e}.role{font-size:42px;fill:#304966}.statement{font-size:38px;fill:#3b536d}.micro{font-size:18px;letter-spacing:2px;fill:#536a83}.signal{stroke-dasharray:8 12;animation:travel 18s linear infinite}@keyframes travel{to{stroke-dashoffset:-200}}@media(prefers-reduced-motion:reduce){.signal{animation:none}}
+  </style>
+  <rect width="1200" height="400" rx="18" fill="#f3f6fc"/>
+  <path d="M0 330H1200M0 360H1200M0 390H1200M820 0V400M860 0V400M900 0V400" stroke="#304966" stroke-opacity=".07"/>
+  <path d="M0 66H1200M0 106H1200M0 146H1200" stroke="#304966" stroke-opacity=".05"/>
+  <text x="66" y="82" class="label">PERSONAL PORTFOLIO / 01</text>
+  <text x="62" y="165" class="name">Prabhu Yallannavar</text>
+  <text x="66" y="211" class="role">Computer Science &amp; Engineering student</text>
+  <text x="66" y="263" class="statement">Learning new technologies. Building useful projects.</text>
+  <circle cx="71" cy="320" r="5" fill="#198554"/>
+  <text x="88" y="325" class="micro">SADALGA  ·  ONE IDEA AT A TIME</text>
+  <g fill="none" stroke="#245a9c" stroke-width="2">
+    <path d="M900 111H970Q1000 111 1000 141V164Q1000 190 1026 190H1107Q1135 190 1135 216V245Q1135 270 1160 270H1198" opacity=".8"/>
+    <path d="M930 64V118Q930 143 955 143H985" opacity=".4"/>
+    <path d="M910 315H980Q1005 315 1005 290V270Q1005 245 1030 245H1090" opacity=".55"/>
+    <path class="signal" d="M900 111H970Q1000 111 1000 141V164Q1000 190 1026 190H1107Q1135 190 1135 216V245Q1135 270 1160 270H1198" stroke="#245a9c"/>
+  </g>
+  <g fill="#f3f6fc" stroke="#245a9c" stroke-width="2"><circle cx="900" cy="111" r="7"/><circle cx="1000" cy="190" r="7"/><circle cx="1135" cy="216" r="7"/><circle cx="1005" cy="290" r="7"/></g>
+  <g fill="#198554"><circle cx="1000" cy="141" r="4"/><circle cx="1135" cy="245" r="4"/></g>
+  <text x="1030" y="167" class="micro">IDEA / UI</text>
+  <text x="1020" y="354" class="micro">KEEP MAKING</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img" aria-labelledby="title desc">
+  <title id="title">Student Hub</title><desc id="desc">A light student dashboard sketch connecting class schedule, notes, and to-dos.</desc>
+  <style>text{font-family:Arial,Helvetica,sans-serif}.small{font-size:13px;letter-spacing:2px;fill:#536a83}.line{fill:#102a4e}.route{stroke-dasharray:7 9;animation:flow 16s linear infinite}@keyframes flow{to{stroke-dashoffset:-128}}@media(prefers-reduced-motion:reduce){.route{animation:none}}</style>
+  <rect width="640" height="320" rx="16" fill="#eaf0f8"/><path d="M0 258H640M0 282H640M510 0V320M550 0V320M590 0V320" stroke="#304966" stroke-opacity=".08"/>
+  <text x="34" y="42" class="small">01 / DASHBOARD CONCEPT</text>
+  <rect x="105" y="77" width="390" height="188" rx="12" fill="#fff" stroke="#245a9c" stroke-opacity=".55"/>
+  <circle cx="128" cy="98" r="4" fill="#198554"/><circle cx="143" cy="98" r="4" fill="#245a9c"/><circle cx="158" cy="98" r="4" fill="#8294ad"/>
+  <text x="129" y="134" font-size="21" fill="#102a4e" font-family="Arial">Today, together.</text>
+  <rect x="129" y="151" width="142" height="80" rx="7" fill="#e8f0fb"/><text x="143" y="173" class="small">SCHEDULE</text><path d="M143 189h89M143 204h65M143 219h78" stroke="#245a9c" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+  <rect x="287" y="151" width="81" height="80" rx="7" fill="#e8f0fb"/><text x="300" y="174" class="small">NOTES</text><path d="M300 190h55M300 205h44M300 220h50" stroke="#536a83" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+  <rect x="384" y="151" width="87" height="80" rx="7" fill="#e8f0fb"/><text x="397" y="174" class="small">TO-DOS</text><path d="M398 193h7l4 4 7-8m5 5h37m-53 17h7l4 4 7-8m5 5h32" fill="none" stroke="#198554" stroke-width="2"/>
+  <path class="route" d="M34 290H165Q185 290 185 270V250" fill="none" stroke="#245a9c" stroke-width="2"/>
+  <circle cx="185" cy="250" r="4" fill="#198554"/><text x="398" y="290" class="small">ONE PLACE / MANY THREADS</text>
+</svg>

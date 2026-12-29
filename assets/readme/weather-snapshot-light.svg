@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img" aria-labelledby="title desc">
+  <title id="title">Weather Snapshot</title><desc id="desc">A simple weather display with a cloud, sun, and readable snapshot layout.</desc>
+  <style>text{font-family:Arial,Helvetica,sans-serif}.small{font-size:13px;letter-spacing:2px;fill:#536a83}.route{stroke-dasharray:7 10;animation:flow 17s linear infinite}@keyframes flow{to{stroke-dashoffset:-150}}@media(prefers-reduced-motion:reduce){.route{animation:none}}</style>
+  <rect width="640" height="320" rx="16" fill="#e8f0fb"/><path d="M0 258H640M0 282H640M510 0V320M550 0V320M590 0V320" stroke="#304966" stroke-opacity=".07"/>
+  <text x="34" y="42" class="small">03 / WEATHER AT A GLANCE</text>
+  <rect x="190" y="67" width="258" height="214" rx="18" fill="#fff" stroke="#198554" stroke-opacity=".35"/>
+  <text x="218" y="103" class="small">YOUR CITY</text>
+  <circle cx="387" cy="127" r="24" fill="#e0aa43"/><g stroke="#e0aa43" stroke-width="3" stroke-linecap="round"><path d="M387 89v-9m0 94v-9m38-38h9m-94 0h9m65-27 7-7m-66 66 7-7m52 0 7 7m-66-66 7 7"/></g>
+  <path d="M229 156a22 22 0 0 1 43-6 18 18 0 0 1 18 19h-70a16 16 0 0 1 9-13Z" fill="#245a9c" opacity=".75"/>
+  <text x="218" y="225" font-size="62" fill="#102a4e" font-family="Arial">24°</text><text x="220" y="255" class="small">A BRIGHT DAY TO BUILD</text>
+  <path class="route" d="M32 291H175Q194 291 194 272V250" fill="none" stroke="#198554" stroke-width="2"/><text x="420" y="298" class="small">USEFUL DATA / CLEAR VIEW</text>
+</svg>

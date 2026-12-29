@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img" aria-labelledby="title desc">
+  <title id="title">Personal Planner</title><desc id="desc">A quiet weekly planner illustration with a focus on approachable daily priorities.</desc>
+  <style>text{font-family:Arial,Helvetica,sans-serif}.small{font-size:13px;letter-spacing:2px;fill:#536a83}.trace{stroke-dasharray:5 9;animation:flow 20s linear infinite}@keyframes flow{to{stroke-dashoffset:-140}}@media(prefers-reduced-motion:reduce){.trace{animation:none}}</style>
+  <rect width="640" height="320" rx="16" fill="#f3f6fc"/><path d="M0 258H640M0 282H640M520 0V320M560 0V320M600 0V320" stroke="#304966" stroke-opacity=".07"/>
+  <text x="34" y="42" class="small">02 / WEEKLY PLANNER</text>
+  <rect x="102" y="72" width="436" height="205" rx="14" fill="#fff" stroke="#245a9c" stroke-opacity=".45"/>
+  <text x="132" y="111" font-size="23" fill="#102a4e" font-family="Arial">Your week, gently.</text><text x="132" y="135" class="small">A LITTLE SPACE FOR WHAT MATTERS</text>
+  <path d="M132 162H507" stroke="#304966" stroke-opacity=".2"/>
+  <g fill="#e8f0fb" stroke="#245a9c" stroke-opacity=".5"><rect x="132" y="180" width="76" height="70" rx="8"/><rect x="219" y="180" width="76" height="70" rx="8"/><rect x="306" y="180" width="76" height="70" rx="8"/><rect x="393" y="180" width="76" height="70" rx="8"/></g>
+  <g fill="#536a83" font-size="12" font-family="Arial"><text x="150" y="201">MON</text><text x="237" y="201">TUE</text><text x="324" y="201">WED</text><text x="411" y="201">THU</text></g>
+  <g fill="#198554"><circle cx="150" cy="223" r="4"/><circle cx="237" cy="223" r="4"/><circle cx="324" cy="223" r="4"/><circle cx="411" cy="223" r="4"/></g>
+  <path class="trace" d="M34 291H119Q139 291 139 270V249" fill="none" stroke="#245a9c" stroke-width="2"/><text x="405" y="296" class="small">PRIORITIES, NOT PRESSURE</text>
+</svg>

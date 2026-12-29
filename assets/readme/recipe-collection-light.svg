@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img" aria-labelledby="title desc">
+  <title id="title">Recipe Collection</title><desc id="desc">An editorial recipe card with ingredient marks and a simple serving illustration.</desc>
+  <style>text{font-family:Arial,Helvetica,sans-serif}.small{font-size:13px;letter-spacing:2px;fill:#536a83}.route{stroke-dasharray:6 9;animation:flow 19s linear infinite}@keyframes flow{to{stroke-dashoffset:-150}}@media(prefers-reduced-motion:reduce){.route{animation:none}}</style>
+  <rect width="640" height="320" rx="16" fill="#f3f6fc"/><path d="M0 258H640M0 282H640M510 0V320M550 0V320M590 0V320" stroke="#304966" stroke-opacity=".07"/>
+  <text x="34" y="42" class="small">04 / RECIPE COLLECTION</text>
+  <rect x="157" y="68" width="327" height="213" rx="9" fill="#fff" stroke="#a45b2e" stroke-opacity=".45"/>
+  <text x="187" y="103" font-size="12" letter-spacing="2" fill="#8a4b29" font-family="Arial">FRESH &amp; SIMPLE</text>
+  <text x="187" y="145" font-size="26" fill="#102a4e" font-family="Arial" font-weight="700">A little more</text><text x="187" y="175" font-size="26" fill="#102a4e" font-family="Arial" font-weight="700">flavor.</text>
+  <path d="M187 192h49" stroke="#a45b2e" stroke-width="3"/>
+  <g transform="translate(375 118)" fill="none" stroke="#198554" stroke-width="2"><circle cx="34" cy="34" r="34" opacity=".7"/><circle cx="34" cy="34" r="23"/><path d="M34 0v15M0 34h15m38 0h15M34 53v15M10 10l11 11m26 26 11 11m0-48L47 21M21 47 10 58"/></g>
+  <text x="187" y="245" class="small">BROWSE / READ / MAKE</text>
+  <path class="route" d="M32 291H139Q158 291 158 272V252" fill="none" stroke="#a45b2e" stroke-width="2"/><text x="390" y="298" class="small">CLEAR / EASY TO BROWSE</text>
+</svg>
