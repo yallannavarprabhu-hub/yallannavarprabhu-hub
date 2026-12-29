@@ -1,13 +1,13 @@
 /* ---------- Theme and base styles ---------- */
 :root {
   color-scheme: dark;
-  --bg: #080d17;
-  --bg-soft: #0c1320;
-  --surface: #101a2a;
-  --surface-light: #142137;
+  --bg: #091a33;
+  --bg-soft: #0d2445;
+  --surface: #102a4e;
+  --surface-light: #14335d;
   --line: rgba(179, 197, 224, 0.13);
   --text: #f3f6fc;
-  --muted: #9aa8bd;
+  --muted: #aab7c9;
   --blue: #70a9ff;
   --blue-bright: #8db9ff;
   --font-body: "DM Sans", sans-serif;
@@ -64,7 +64,7 @@ textarea {
 .section-bordered {
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
-  background: linear-gradient(110deg, rgba(14, 24, 40, 0.56), rgba(8, 13, 23, 0.2));
+  background: linear-gradient(110deg, rgba(20, 51, 93, 0.56), rgba(9, 26, 51, 0.2));
 }
 
 h1,
@@ -109,7 +109,7 @@ h2 {
   z-index: 10;
   top: 0;
   border-bottom: 1px solid rgba(179, 197, 224, 0.09);
-  background: rgba(8, 13, 23, 0.86);
+  background: rgba(9, 26, 51, 0.86);
   backdrop-filter: blur(18px);
 }
 
@@ -956,7 +956,7 @@ h2 {
 
 .site-footer {
   border-top: 1px solid var(--line);
-  background: #080d17;
+  background: var(--bg);
 }
 
 .footer-inner {
