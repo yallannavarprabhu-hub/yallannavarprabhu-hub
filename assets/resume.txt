@@ -1,0 +1,40 @@
+PRABHU SUNIL YALLANNAVAR
+Computer Science & Engineering Student | Aspiring Front-end Developer
+Sadalga
+
+CONTACT
+Email: yallannavarprabhu@gmail.com
+GitHub: https://github.com/yallannavarprabhu-hub
+
+PROFILE
+Computer Science and Engineering student interested in web development and
+building useful, responsive digital experiences. Developing programming and
+web technology foundations through coursework and personal projects.
+
+EDUCATION
+Computer Science and Engineering
+Government Polytechnic, Sadalga
+2024–2027 | Currently pursuing
+
+SELECTED PROJECTS
+Student Hub
+A dashboard concept bringing class schedules, notes, and to-dos together.
+Technologies: HTML, CSS, JavaScript
+
+Personal Planner
+A weekly planning concept focused on making daily priorities manageable.
+Technologies: HTML, CSS, JavaScript
+
+Weather Snapshot
+A beginner-friendly weather interface exploring useful data and clear layouts.
+Technologies: Python, API concepts, UI
+
+Recipe Collection
+A responsive recipe collection focused on approachable browsing.
+Technologies: HTML, CSS Grid, JavaScript
+
+SKILLS
+HTML5, CSS3, JavaScript, Python, Java, Git, GitHub
+
+EXPERIENCE & CERTIFICATES
+No employment experience or certificates have been provided for this resume.

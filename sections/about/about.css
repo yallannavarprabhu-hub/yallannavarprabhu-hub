@@ -1,0 +1,19 @@
+.about-grid {
+  align-items: start;
+}
+
+.about-avatar {
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.24);
+}
+
+.skill-card {
+  background: linear-gradient(145deg, rgba(24, 39, 39, 0.88), rgba(15, 24, 25, 0.76));
+}
+
+.education-item {
+  transition: border-color 180ms ease;
+}
+
+.education-item:hover {
+  border-color: rgba(143, 224, 197, 0.34);
+}

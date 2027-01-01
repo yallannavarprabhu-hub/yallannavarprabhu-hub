@@ -1,0 +1,19 @@
+.contact-form {
+  border-color: rgba(190, 218, 210, 0.16);
+  background: rgba(17, 29, 30, 0.8);
+}
+
+.form-row input,
+.form-row textarea {
+  background: #0c1416;
+}
+
+.contact-email {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 440px) {
+  .contact-email {
+    font-size: 1rem;
+  }
+}

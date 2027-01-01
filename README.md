@@ -110,3 +110,32 @@ Project-specific live demos and repository URLs aren't listed in the portfolio y
 </p>
 
 <sub>Portfolio gaps to fill: direct repository or live-demo links for each project, work or internship experience (if any), and individual LinkedIn and Instagram profile URLs. The portfolio currently links to the generic LinkedIn and Instagram homepages, so they are intentionally omitted here.</sub>
+
+## Run the portfolio locally
+
+The website uses plain HTML, CSS, and JavaScript. No build step or package install is required.
+
+1. Open `index.html` in a browser, or serve this folder with a local web server.
+2. For example, from this folder run `python -m http.server 8000`.
+3. Visit `http://localhost:8000`.
+
+The contact form opens your default email app. The downloadable resume is `assets/resume.txt`; update it when you have additional experience or credentials to include.
+
+## Website files
+
+```text
+index.html
+style.css
+script.js
+assets/
+  resume.txt
+  readme/
+sections/
+  home/home.css
+  about/about.css
+  certificates/certificates.css
+  projects/projects.css
+  contact/contact.css
+```
+
+Each section's HTML lives in `index.html` so the navigation and smooth scrolling work as one accessible page. Styles are split into the matching section folders.
